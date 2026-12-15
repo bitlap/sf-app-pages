@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /docs/
+Disallow: /scripts/
+Sitemap: https://dreamylost.com/sitemap.xml
